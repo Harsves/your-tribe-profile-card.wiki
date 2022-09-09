@@ -1,0 +1,1 @@
+Bij de analyse fase heb ik bedacht wat ik graag in mijn kaartje wilde, zoals mijn naam, social kanalen, een foto en een kleine omschrijving over wat ik leuk vind om te doen en waar ik vandaan kom. 
