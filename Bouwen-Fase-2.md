@@ -1,0 +1,5 @@
+Voor de tweede versie kon ik wat meer van mezelf laten zien. Ik hierbij gebruik gemaakt van HTML, CSS en JavaScript(JQuery). Doormiddel van een hide en show code kon ik ervoor zorgen dat zodra je op de knop klikte de volgende 'pagina' van het kaartje tevoorschijn komt. Hierbij heb ik ook de hierachie in gedachten gehouden.
+
+![Schermafbeelding 2022-09-09 om 13 17 38](https://user-images.githubusercontent.com/112931845/189338369-fbbfdd5c-b120-4ec2-bac4-2ee499eacc78.png) ![Schermafbeelding 2022-09-09 om 13 17 46](https://user-images.githubusercontent.com/112931845/189338400-e23a07e0-c0d0-4e90-a80b-b05e823175c1.png) ![Schermafbeelding 2022-09-09 om 13 18 11](https://user-images.githubusercontent.com/112931845/189338468-2ae4dd00-7c94-43ba-90ef-644f6200a830.png) ![Schermafbeelding 2022-09-09 om 13 18 19](https://user-images.githubusercontent.com/112931845/189338492-6926d41a-2229-45d6-bc0d-62e1367054ec.png) ![Schermafbeelding 2022-09-09 om 13 18 24](https://user-images.githubusercontent.com/112931845/189338507-954bb6e5-7513-4ce1-a6ba-fef9684578a7.png)
+
+
