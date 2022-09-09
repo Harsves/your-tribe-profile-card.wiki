@@ -1,4 +1,7 @@
 Bij de ontwerpfase heb ik schetsen gemaakt voor mijn eerste ontwerp. Ik had gekozen om alles op een pagina te doen, en het minimalistisch te houden, daar hou ik van. 
 
+![1](https://user-images.githubusercontent.com/112931845/189336247-11119ba4-8052-480d-9d41-d57f960ef0ff.jpg)
 
-![1](https://user-images.githubusercontent.com/112931845/189335781-40fcd5d5-4d73-4b8d-8453-ace2306fb4ba.jpg)
+Vervolgens heb ik gekozen voor een ontwerp die ik mooi vond en daar heb ik gekeken welke codes ik daarvoor nodig had
+
+![2](https://user-images.githubusercontent.com/112931845/189336392-c90d392d-b254-480f-8428-1ed8a96e971c.jpg)
