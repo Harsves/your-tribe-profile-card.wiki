@@ -1,0 +1,1 @@
+Nadat we een presentatie hadden gekregen over Visuele Hierarchie ben ik gaan kijken hoe ik dat het beste kon toepassen. Ik wilde niet meer alles op 1 pagina, en ging toen experimenteren bij de ontwerpfase
