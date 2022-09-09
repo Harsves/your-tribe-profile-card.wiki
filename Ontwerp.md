@@ -4,4 +4,5 @@ Bij de ontwerpfase heb ik schetsen gemaakt voor mijn eerste ontwerp. Ik had geko
 
 Vervolgens heb ik gekozen voor een ontwerp die ik mooi vond en daar heb ik gekeken welke codes ik daarvoor nodig had
 
-![2](https://user-images.githubusercontent.com/112931845/189336392-c90d392d-b254-480f-8428-1ed8a96e971c.jpg)
+![2](https://user-images.githubusercontent.com/112931845/189336517-3d968798-2fcf-4d56-ba0c-adbb731551a1.jpg)
+
