@@ -1,0 +1,1 @@
+Bij dit ontwerp was er alleen een probleem bij de tweede 'pagina', als je het venster gaat schalen dan kan de tekst van de afbeelding verschuiven en daarom niet leesbaar meer zijn. Ik weet nog niet zo goed hoe ik dat kan aanpassen.
